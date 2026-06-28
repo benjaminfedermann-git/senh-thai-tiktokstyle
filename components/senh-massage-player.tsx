@@ -234,6 +234,7 @@ export function SenhMassagePlayer() {
             <Image
               alt="SENH Thai Massage Logo"
               height={181}
+              loading="eager"
               src="/senh/senh-logo-white.png"
               width={150}
             />
@@ -275,12 +276,13 @@ export function SenhMassagePlayer() {
               <div className="senh-heat" />
 
               <Image
-                alt=""
-                className="senh-scene-logo"
-                height={181}
-                src="/senh/senh-logo-white.png"
-                width={150}
-              />
+              alt=""
+              className="senh-scene-logo"
+              height={181}
+              loading="eager"
+              src="/senh/senh-logo-white.png"
+              width={150}
+            />
 
               <div className="senh-scene-copy">
                 <span>{activeScene.detail}</span>
