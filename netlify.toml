@@ -7,5 +7,5 @@
 
 [build.environment]
   NODE_VERSION = "22"
-  PNPM_VERSION = "10.17.1"
+  PNPM_VERSION = "11.7.0"
   NETLIFY_NEXT_SKEW_PROTECTION = "true"
